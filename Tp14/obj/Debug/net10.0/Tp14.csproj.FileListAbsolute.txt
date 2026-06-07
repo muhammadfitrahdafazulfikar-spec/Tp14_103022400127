@@ -1,0 +1,14 @@
+B:\Daffa\kampus\Semester 4\KPL\TP14\Tp14\Tp14\bin\Debug\net10.0\Tp14.exe
+B:\Daffa\kampus\Semester 4\KPL\TP14\Tp14\Tp14\bin\Debug\net10.0\Tp14.deps.json
+B:\Daffa\kampus\Semester 4\KPL\TP14\Tp14\Tp14\bin\Debug\net10.0\Tp14.runtimeconfig.json
+B:\Daffa\kampus\Semester 4\KPL\TP14\Tp14\Tp14\bin\Debug\net10.0\Tp14.dll
+B:\Daffa\kampus\Semester 4\KPL\TP14\Tp14\Tp14\bin\Debug\net10.0\Tp14.pdb
+B:\Daffa\kampus\Semester 4\KPL\TP14\Tp14\Tp14\obj\Debug\net10.0\Tp14.GeneratedMSBuildEditorConfig.editorconfig
+B:\Daffa\kampus\Semester 4\KPL\TP14\Tp14\Tp14\obj\Debug\net10.0\Tp14.AssemblyInfoInputs.cache
+B:\Daffa\kampus\Semester 4\KPL\TP14\Tp14\Tp14\obj\Debug\net10.0\Tp14.AssemblyInfo.cs
+B:\Daffa\kampus\Semester 4\KPL\TP14\Tp14\Tp14\obj\Debug\net10.0\Tp14.csproj.CoreCompileInputs.cache
+B:\Daffa\kampus\Semester 4\KPL\TP14\Tp14\Tp14\obj\Debug\net10.0\Tp14.dll
+B:\Daffa\kampus\Semester 4\KPL\TP14\Tp14\Tp14\obj\Debug\net10.0\refint\Tp14.dll
+B:\Daffa\kampus\Semester 4\KPL\TP14\Tp14\Tp14\obj\Debug\net10.0\Tp14.pdb
+B:\Daffa\kampus\Semester 4\KPL\TP14\Tp14\Tp14\obj\Debug\net10.0\Tp14.genruntimeconfig.cache
+B:\Daffa\kampus\Semester 4\KPL\TP14\Tp14\Tp14\obj\Debug\net10.0\ref\Tp14.dll
